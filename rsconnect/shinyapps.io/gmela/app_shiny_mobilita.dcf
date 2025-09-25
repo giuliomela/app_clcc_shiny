@@ -1,0 +1,12 @@
+name: app_shiny_mobilita
+title:
+username: gmela
+account: gmela
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14751563
+bundleId: 10329781
+url: https://gmela.shinyapps.io/app_shiny_mobilita/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
